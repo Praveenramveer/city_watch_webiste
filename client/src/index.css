@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Premium Professional Dark Palette */
+  --background: 222 47% 7%; /* #0B1220 Deep Dark */
+  --foreground: 210 40% 98%;
+  
+  --primary: 215 68% 14%; /* #0B1F3B - Trust Blue */
+  --primary-foreground: 210 40% 98%;
+  
+  --secondary: 214 51% 25%; /* #1F3A5F - Steel Blue */
+  --secondary-foreground: 210 40% 98%;
+  
+  --muted: 215 16% 47%; /* #64748B - Text Muted */
+  --muted-foreground: 215 16% 47%;
+  
+  --accent: 175 62% 45%; /* #2EC4B6 - Hope Teal */
+  --accent-foreground: 210 40% 98%;
+  
+  --destructive: 6 56% 49%; /* #C44536 - Alert Red */
+  --destructive-foreground: 210 40% 98%;
+
+  --border: 217.2 32.6% 17.5%;
+  --input: 217.2 32.6% 17.5%;
+  --ring: 175 62% 45%;
+  
+  --radius: 0.5rem;
+}
+
+@layer base {
+  body {
+    @apply antialiased overflow-x-hidden text-white;
+    background: radial-gradient(circle at center, #1F3A5F 0%, #0B1220 100%);
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply font-bold tracking-tight text-white;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-2xl border border-white/10 shadow-2xl;
+  }
+
+  .shield-glow {
+    filter: drop-shadow(0 0 30px rgba(46, 196, 182, 0.4));
+  }
+
+  @keyframes float-3d {
+    0%, 100% { transform: translateY(0) rotateX(0deg) rotateY(0deg); }
+    33% { transform: translateY(-30px) rotateX(5deg) rotateY(10deg); }
+    66% { transform: translateY(-15px) rotateX(-5deg) rotateY(-10deg); }
+  }
+
+  .animate-float-3d {
+    animation: float-3d 10s ease-in-out infinite;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+  }
+
+  @keyframes pulse-mesh {
+    0%, 100% { opacity: 0.3; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.1); }
+  }
+
+  .bg-mesh {
+    background-image: radial-gradient(at 0% 0%, rgba(46, 196, 182, 0.1) 0, transparent 50%),
+                      radial-gradient(at 100% 0%, rgba(11, 31, 59, 0.2) 0, transparent 50%),
+                      radial-gradient(at 100% 100%, rgba(46, 196, 182, 0.1) 0, transparent 50%),
+                      radial-gradient(at 0% 100%, rgba(11, 31, 59, 0.2) 0, transparent 50%);
+    animation: pulse-mesh 15s ease-in-out infinite;
+  }
+}

@@ -1,0 +1,76 @@
+Redesign and upgrade the entire UI of this web application to look highly professional, modern, and trustworthy, suitable for a government-supported missing person alert system.
+
+UI THEME & DESIGN GOALS:
+- The UI should feel serious, calm, and trustworthy, not playful.
+- The emotional tone should convey safety, urgency, and hope.
+- The design should reflect responsibility, public service, and reliability.
+
+COLOR PALETTE:
+- Primary color: Deep blue or navy blue (trust, authority)
+- Secondary color: White and light gray (clean, minimal)
+- Accent color: Soft teal or green (hope and safety)
+- Error/alert color: Muted red (only for alerts, not overused)
+- Avoid bright or flashy colors.
+
+TYPOGRAPHY:
+- Use clean, modern fonts (e.g., Inter, Roboto, or Segoe UI).
+- Headings should be bold and clear.
+- Body text should be simple, readable, and well-spaced.
+- No decorative or playful fonts.
+
+LAYOUT & STRUCTURE:
+- Use a clean, centered layout with good spacing.
+- Proper padding, margins, and alignment across all pages.
+- Use card-based sections with subtle shadows.
+- Pages should feel uncluttered and professional.
+
+ANIMATIONS & INTERACTIONS (SUBTLE ONLY):
+- Smooth fade-in animations for pages and cards.
+- Soft slide-up animation for forms when they load.
+- Button hover effects with gentle color transitions.
+- Input focus animations (border highlight, smooth transitions).
+- No heavy or flashy animations.
+
+PAGES TO STYLE:
+
+1. PUBLIC HOME / CITIZEN REGISTRATION PAGE:
+- Clean landing page with a strong headline explaining the purpose.
+- Short emotional tagline about helping find missing people faster.
+- Registration form styled as a professional card.
+- Clear labels for phone number and state selection.
+- Primary CTA button styled professionally ("Register for Alerts").
+
+2. ADMIN PORTAL (HIDDEN PAGE):
+- Minimal, serious admin login page.
+- Admin key input should look secure and official.
+- No mention of admin portal on public UI.
+- Professional form layout with warning text about authorized access only.
+
+3. ALERT CREATION PAGE (ADMIN ONLY):
+- Professional multi-section form:
+  - Missing person details
+  - Mandatory photo upload (clearly highlighted)
+  - Contact number field
+  - Description textarea
+- Use section dividers and headings.
+- Upload component should look clean and reliable.
+- Primary action button: "Send Alert" with confirmation animation.
+
+4. SMS PREVIEW / CONFIRMATION UI:
+- Show a professional alert preview card.
+- Clearly display photo thumbnail, name, state, and contact number.
+- Use calm warning colors to indicate urgency.
+
+ACCESSIBILITY & UX:
+- Ensure good contrast for readability.
+- Buttons should be large and clear.
+- Forms should show validation feedback politely.
+- UI should work well on mobile and desktop.
+
+GENERAL RULES:
+- Keep the UI minimal and professional.
+- No unnecessary elements.
+- No playful icons or emojis.
+- Focus on clarity, trust, and public safety.
+
+The final UI should feel like an official civic-tech platform that citizens and authorities can trust during critical situations.

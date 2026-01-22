@@ -1,0 +1,90 @@
+Upgrade the UI/UX of this application to a premium, professional civic-tech interface focused on protecting and finding missing persons.
+
+GLOBAL DESIGN DIRECTION:
+- Background must remain white or very light gray.
+- The UI should feel like an official public safety platform.
+- Use subtle 3D-style animations (NOT flashy).
+- The core visual metaphor is a SHIELD representing protection, safety, and trust.
+
+COLOR PALETTE (USE EXACT HEX CODES):
+- Primary (Trust Blue): #0B1F3B
+- Secondary (Steel Blue): #1F3A5F
+- Accent (Hope Teal): #2EC4B6
+- Soft Gray (Background sections): #F5F7FA
+- Glass Card Border: rgba(255,255,255,0.25)
+- Alert Red (Minimal use): #C44536
+- Text Dark: #0F172A
+- Text Muted: #64748B
+
+TYPOGRAPHY:
+- Use Inter or Segoe UI.
+- Headings: Bold, authoritative.
+- Body text: Clean, readable, spaced.
+- Avoid decorative fonts completely.
+
+HERO SECTION (IMPORTANT):
+- Add a large central 3D-style SHIELD animation.
+- The shield should:
+  - Slowly float up and down.
+  - Have a subtle glow or gradient edge.
+  - Appear protective, not aggressive.
+- Behind the shield, use soft radial gradients or blurred light effects.
+- Add a headline like:
+  "Protecting Lives. Reuniting Families."
+- Add a short emotional subtext about finding missing persons faster.
+
+ANIMATIONS (SUBTLE & PROFESSIONAL):
+- Page load: fade + slight upward motion.
+- Cards: soft glass reflection shimmer on hover.
+- Buttons: smooth color + scale (1.02 max).
+- Forms: slide-up on load.
+- Shield: slow 3D rotation or float loop.
+
+GLASSMORPHISM CARDS:
+- Use glass-style cards for:
+  - Citizen Registration
+  - Admin Login
+  - Alert Creation Form
+- Cards must have:
+  - backdrop-blur
+  - soft transparency
+  - light border
+  - subtle shadow
+- Glass effect must be elegant, not flashy.
+
+ADMIN PORTAL UI:
+- Minimal, serious, secure look.
+- Darker blue tones.
+- Clear warning text: “Authorized Access Only”.
+- No admin references on public UI.
+
+ALERT CREATION PAGE:
+- Structured into sections:
+  - Photo upload (MANDATORY, highlighted)
+  - Personal details
+  - Contact number
+  - Description
+- Use progress-like visual flow.
+- Strong “Send Alert” CTA with confirmation animation.
+
+MOBILE OPTIMIZATION (VERY IMPORTANT):
+- Shield animation must scale down properly.
+- Cards must stack vertically.
+- Buttons must be full-width on mobile.
+- Reduce animation intensity on small screens.
+- Touch-friendly spacing.
+- Forms must be easy to fill with one hand.
+
+DESKTOP OPTIMIZATION:
+- Use centered layout with max-width.
+- Hero section should feel impactful.
+- Shield should be visually dominant but not blocking content.
+
+ACCESSIBILITY:
+- High contrast text.
+- Clear focus states.
+- Calm error messages.
+- No blinking or aggressive motion.
+
+FINAL RESULT:
+The UI must feel like an official, modern, government-grade public safety system that citizens trust during emergencies.

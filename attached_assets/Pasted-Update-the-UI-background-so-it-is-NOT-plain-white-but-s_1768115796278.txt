@@ -1,0 +1,76 @@
+Update the UI background so it is NOT plain white, but still looks clean, premium, and professional.
+
+BACKGROUND DESIGN (VERY IMPORTANT):
+- Do NOT use a flat white background.
+- Use a soft layered background made of:
+  - Very light gradient
+  - Subtle depth
+  - Calm motion
+- The background must feel protective, hopeful, and modern.
+
+BACKGROUND STYLE TO USE:
+- Base gradient:
+  linear-gradient(
+    180deg,
+    #F8FAFF 0%,
+    #EEF2F7 40%,
+    #E6EDF6 100%
+  )
+
+- Add soft radial glow effects behind the hero shield:
+  - Very light blue / teal glow
+  - Low opacity
+  - Large blur radius
+
+- Add abstract wave or mesh shapes with:
+  - opacity: 0.05 – 0.08
+  - slow floating animation
+  - no sharp edges
+
+DO NOT:
+- Do NOT keep pure white (#ffffff) everywhere
+- Do NOT use dark or black backgrounds
+- Do NOT use noisy textures
+
+HERO SECTION (VISUAL FOCUS):
+- Place a large 3D-style shield in the center.
+- The shield should appear to emerge from the background.
+- Behind the shield:
+  - Soft glowing halo
+  - Subtle animated gradient light
+- Shield animation:
+  - Slow floating up & down
+  - Slight 3D rotation
+  - Calm and protective motion
+
+GLASSMORPHISM CARDS:
+- All main content (forms, registration, admin login) must sit inside glass cards.
+- Glass cards must clearly stand out from the background.
+- Use:
+  - backdrop-blur
+  - soft shadow
+  - light border
+- Cards should feel like they are floating above the background.
+
+COLOR PALETTE (STRICT):
+- Primary Blue: #0B1F3B
+- Secondary Blue: #1F3A5F
+- Accent Teal: #2EC4B6
+- Background Light Blue: #EEF2F7
+- Glass Border: rgba(255,255,255,0.3)
+- Text Dark: #0F172A
+- Text Muted: #64748B
+
+MOBILE OPTIMIZATION:
+- Background gradients must scale smoothly on small screens.
+- Reduce glow intensity on mobile.
+- Shield size should scale down but remain visible.
+- Cards must remain readable with strong contrast.
+
+DESKTOP OPTIMIZATION:
+- Background depth should feel spacious.
+- Hero section should feel impactful and emotional.
+- Shield must be the main visual anchor.
+
+FINAL FEEL:
+The background should feel like a calm digital sky of protection — not white, not dark — symbolizing safety, hope, and trust for missing persons and their families.
