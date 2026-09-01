@@ -53,7 +53,7 @@ export class MemStorage implements IStorage {
   }
 
   validateAdminKey(key: string): boolean {
-    const adminKey = process.env.ADMIN_KEY || "admin123";
+    const adminKey = process.env.ADMIN_KEY || "533002";
     return key === adminKey;
   }
 
